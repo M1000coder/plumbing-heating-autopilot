@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Job quote drafting",
+    "role": "Prepares job quote drafting for plumbers and heating engineers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Parts list generation",
+    "role": "Prepares parts list generation for plumbers and heating engineers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Service reminder messages",
+    "role": "Prepares service reminder messages for plumbers and heating engineers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Boiler service record filing",
+    "role": "Prepares boiler service record filing for plumbers and heating engineers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Appointment scheduling",
+    "role": "Prepares appointment scheduling for plumbers and heating engineers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Supplier price comparison",
+    "role": "Prepares supplier price comparison for plumbers and heating engineers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Warranty expiry tracking",
+    "role": "Prepares warranty expiry tracking for plumbers and heating engineers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Customer follow-up drafts",
+    "role": "Prepares customer follow-up drafts for plumbers and heating engineers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Van stock reorder alerts",
+    "role": "Prepares van stock reorder alerts for plumbers and heating engineers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Invoice and payment reminders",
+    "role": "Prepares invoice and payment reminders for plumbers and heating engineers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  }
+]
